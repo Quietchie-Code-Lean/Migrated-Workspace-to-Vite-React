@@ -1,0 +1,40 @@
+/* ROOT */
+:root {
+    /* Base */
+    --bg-body: #0b1020;
+    --text-main: #e5e7eb;
+
+    /* Brand / Accent */
+    --primary: #1e40af;    
+    --secondary: #38bdf8;  
+    --accent: #22c55e;      
+
+    /* Surfaces */
+    --card-bg: rgba(11, 16, 32, 0.95);
+    --footer-bg: #020617;
+    --code-bg: #020617;
+
+    /* Borders & shadows */
+    --border-soft: rgba(148, 163, 184, 0.4);
+    --border-strong: rgba(148, 163, 184, 0.5);
+    --shadow-main: rgba(0, 0, 0, 0.6);
+}
+
+.SectionCards{
+    width: 80vw;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px var(--shadow-main);
+    border: 1px solid var(--border-soft);
+    
+}
+
+.containerCards{
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 1rem;
+}

@@ -1,0 +1,39 @@
+/* ROOT */
+:root {
+    /* Base */
+    --bg-body: #0b1020;
+    --text-main: #e5e7eb;
+
+    /* Brand / Accent */
+    --primary: #1e40af;    
+    --secondary: #38bdf8;  
+    --accent: #22c55e;      
+
+    /* Surfaces */
+    --card-bg: rgba(11, 16, 32, 0.95);
+    --footer-bg: #020617;
+    --code-bg: #020617;
+
+    /* Borders & shadows */
+    --border-soft: rgba(148, 163, 184, 0.4);
+    --border-strong: rgba(148, 163, 184, 0.5);
+    --shadow-main: rgba(0, 0, 0, 0.6);
+
+    /* test border with gradient */
+    --border-gradient: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.hero-banner{
+    min-height: 30vh;
+   /*  border: 1px solid; */
+    border-radius: 12px;
+    border-color: var(--border-gradient);
+    width: 80vw;
+    margin: 4rem auto;
+}
+
+.hero-banner h1{
+    font-size: 3rem;
+    color: var(--primary);
+}
+
