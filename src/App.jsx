@@ -5,6 +5,7 @@ import './App.css'
 import Title from './components/title'
 import SectionCards from './components/SectionCards'
 import Header from './components/header'
+import Footer from './components/footer'
 
 function App() {
 
@@ -14,7 +15,7 @@ function App() {
       <Header />
       <Title />
       <SectionCards />
-
+      <Footer />
     
     </>
   )

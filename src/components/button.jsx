@@ -2,7 +2,7 @@ import './button.css'
 
 const Button = (props) =>{
     return (
-        <div className="button">{props.labelBtn}</div>
+        <button className="button">{props.labelBtn}</button>
     );
 };
 
