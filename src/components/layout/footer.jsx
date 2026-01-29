@@ -1,4 +1,4 @@
-import '../components/footer.css'
+import '../layout/footer.css'
 
 const Footer = () => {
     return(

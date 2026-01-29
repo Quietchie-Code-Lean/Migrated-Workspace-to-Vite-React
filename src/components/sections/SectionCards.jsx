@@ -1,6 +1,6 @@
 import Banner from './banner.jsx'
-import Button from './button.jsx'
-import DevCard from './DevCard.jsx'
+import Button from '../ui/button.jsx'
+import DevCard from '../ui/DevCard.jsx'
 import './SectionCards.css'
 
 const SectionCards = (props) => {
