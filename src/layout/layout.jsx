@@ -1,17 +1,16 @@
 import Footer from "./footer";
 import Header from "./header";
-import { Children } from "react";
 import './layout.css'
 
 
 
 
-const Layout = ({Children}) => {
+const Layout = ({children}) => {
     return (
 
         <div className="layout">
             <Header />
-            <main>{Children}</main>
+            <main>{children}</main>
             <Footer />
         </div>
         
