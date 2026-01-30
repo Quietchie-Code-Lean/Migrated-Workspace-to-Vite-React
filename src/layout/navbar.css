@@ -1,0 +1,81 @@
+.Navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    
+    background-color: #020617;
+    border-bottom: 1px solid rgba(55, 65, 81, 0.6);
+
+    z-index: 1000;
+}
+
+.Navbar-Container{
+    max-width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Navbar-Brand{
+    font-weight: 600;
+    font-size: 1rem;
+    color: #e5e7eb;
+}
+
+.Navbar-Links{
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.Navbar-Links a{
+    text-decoration: none;
+    font-size: 0.95rem;
+    color: #e5e7eb;    
+}
+.Navbar-Links a:hover{
+    color: #38bdf8;
+}
+
+/*  Logo react */
+
+.Vite-React-logos{
+    display: flex;
+    align-items: center;
+}
+
+.logo-navbar {
+    max-height: 30px;
+    width: auto;
+    display: block;
+    will-change: filter;
+    transition: filter 300ms;
+}
+
+.logo-navbar:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo-navbar.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo-navbar.react {
+    animation: logo-spin infinite 20s linear;
+  }
+}

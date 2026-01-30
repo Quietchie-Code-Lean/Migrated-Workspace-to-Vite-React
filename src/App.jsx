@@ -15,6 +15,7 @@ function App() {
       </Layout>
 
       /* 
+      
       React Read the syntax up there like this line
 
       Layout({ children: <Home /> }) 
