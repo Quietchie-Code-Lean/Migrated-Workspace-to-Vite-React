@@ -2,8 +2,8 @@
 import './App.css'
 import Layout from './layout/layout.jsx'
 import Home from './pages/home.jsx'
+/* import PracticeArea from './pages/practice-area.jsx' */
 
-/* import PracticeArea from './practice/practice-area.jsx' */
 
 function App() {
 
@@ -15,7 +15,7 @@ function App() {
       </Layout>
 
       /* 
-      
+
       React Read the syntax up there like this line
 
       Layout({ children: <Home /> }) 

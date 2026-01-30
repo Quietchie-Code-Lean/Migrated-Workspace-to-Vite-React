@@ -1,14 +1,17 @@
-import PracticeArea from "../practice/practice-area"
-
-
 const Playground = () => {
-    return (
-        <>
-            <h1>Playground</h1>
-            <PracticeArea/>
-        </>
-    );
-};
+  return (
+    <section className="playground">
+        
+      <h1>Playground</h1>
+      <p>
+        Free experimentation zone. This area is intentionally unstructured.
+      </p>
 
+      {/* Explosion Area*/}
+
+
+    </section>
+  );
+};
 
 export default Playground;
