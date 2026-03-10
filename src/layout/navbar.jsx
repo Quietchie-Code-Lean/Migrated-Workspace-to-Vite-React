@@ -1,5 +1,6 @@
 import './navbar.css'
-import reactLogo from '../assets/react.svg'
+import reactLogo from '../assets/react.svg';
+import { NavLink } from 'react-router-dom';
 
 const Navbar = () => {
     return (
@@ -18,9 +19,19 @@ const Navbar = () => {
                 </div>
 
                 <ul className="Navbar-Links">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Practice Area</a></li>
-                    <li><a href="#">Playground</a></li>
+
+                    <li>
+                        <NavLink to="/">Home</NavLink>
+                    </li>
+
+                    <li>
+                        <NavLink to="/PracticeArea">Practice Area</NavLink>
+                    </li>
+
+                    <li>
+                        <NavLink to="/Playground">Playground</NavLink>
+                    </li>
+
                 </ul>
 
             </div>

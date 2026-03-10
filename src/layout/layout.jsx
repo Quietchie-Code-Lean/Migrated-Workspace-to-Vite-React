@@ -1,21 +1,25 @@
+/* Components */
+import Navbar from "./Navbar.jsx"
+import Footer from "./Footer.jsx";
 
-import Navbar from "./navbar.jsx"
-import Footer from "./footer.jsx";
-import Header from "./header.jsx";
+/* Css Styles */
 import './layout.css'
 
+/* React-Router-Dom dependencies */
+import { Outlet } from "react-router-dom";
 
 
 
-const Layout = ({children}) => {
+
+const Layout = () => {
     return (
-
+<>
         <div className="layout">
             <Navbar />
-            <Header />
-            <main>{children}</main>
+            <Outlet />
             <Footer />
         </div>
+</>
         
     )
 };

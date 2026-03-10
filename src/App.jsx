@@ -1,20 +1,42 @@
 
+import { Route, Routes } from 'react-router-dom'
 import './App.css'
+
+import Home from './views/Home.jsx'
+import PracticeArea from './views/PracticeArea.jsx'
+import Playground from './views/playground.jsx'
 import Layout from './layout/layout.jsx'
-import Home from './pages/home.jsx'
-/* import PracticeArea from './pages/practice-area.jsx' */
+
 
 
 function App() {
 
   return (
 
-      <Layout>
+    <>
+    
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="PracticeArea" element={<PracticeArea />} />
+        <Route path="Playground" element={<Playground />} />  
+      </Route>
+    </Routes>
+    
+    </>
+
+
+
+     /*  
+     
+     Old code working over refactors on top.
+     
+     <Layout>
         <Home/>
-        {/* <PracticeArea /> */}
+        <PracticeArea />
       </Layout>
 
-      /* 
+      
 
       React Read the syntax up there like this line
 
@@ -25,10 +47,10 @@ function App() {
       the correct expresion is an Object
         {    key:    Value   } 
         { children: <Home /> }
-
-      */
+ */
+     
   
-  )
-}
+  );
+};
 
-export default App
+export default App;

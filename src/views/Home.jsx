@@ -1,7 +1,10 @@
+import Header from "../layout/Header.jsx"
 
 const Home = () => {
     return (
-    
+
+        <>
+            <Header />
             <div className="home">
 
                 <section className="home-hero">
@@ -58,6 +61,7 @@ const Home = () => {
                 </section>
 
             </div>
+        </>
 
     );
 };
